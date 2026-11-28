@@ -5,7 +5,7 @@
 <link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#f4efe8">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}body{margin:0}[hidden]{display:none!important}</style>
 <script>
-const APP_V="1795870982";
+const APP_V="1795885252";
 async function checkUpdate(){try{const r=await fetch("version.txt?"+Date.now(),{cache:"no-store"});const v=(await r.text()).trim();
  if(v&&v!==APP_V&&sessionStorage.getItem("tried")!==v){sessionStorage.setItem("tried",v);location.replace(location.pathname+"?v="+v);}}catch(e){}}
 checkUpdate();document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkUpdate();});
@@ -409,7 +409,7 @@ const ED = {
  },
  "Füüsika": {
   topic: "Aine agregaatoleku muutumine: sulamine, tahkumine, aurumine, keemine",
-  tests: [["2026-11-27","KT: Aine oleku muutumine. Siseenergia","Õpik ptk 3 (lk 36–48), Tera tööleht „Aine olekud ja siseenergia“, Videoõps „Sulamine ja tahkumine“."]],
+  tests: [],
   hw: [["2026-11-13","Ptk 3 „Aine agregaatoleku muutumine“: 10. Sulamine ja tahkumine – tööleht ülesanded 1–4 (Tera: ülesanded. Aine olekud ja siseenergia). Abiks õpik lk 36–48 ja Videoõps „Sulamine ja tahkumine“."]],
   simple: [
    "Ainel on 3 olekut (<b>agregaatolekut</b>): <b>tahke</b>, <b>vedel</b> ja <b>gaasiline</b>. Olek oleneb sellest, kui kiiresti osakesed liiguvad ja kui tugevalt nad üksteist tõmbavad.",
