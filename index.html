@@ -5,7 +5,7 @@
 <link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#f4efe8">
 <style>:root{padding-top:env(safe-area-inset-top,0px)}body{margin:0}[hidden]{display:none!important}</style>
 <script>
-const APP_V="1796130069";
+const APP_V="1796144499";
 async function checkUpdate(){try{const r=await fetch("version.txt?"+Date.now(),{cache:"no-store"});const v=(await r.text()).trim();
  if(v&&v!==APP_V&&sessionStorage.getItem("tried")!==v){sessionStorage.setItem("tried",v);location.replace(location.pathname+"?v="+v);}}catch(e){}}
 checkUpdate();document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkUpdate();});
@@ -636,7 +636,7 @@ const ED = {
  },
  "Käsitöö": {
   topic: "Tikkimine ja kudumine",
-  tests: [["2026-11-30","II ülesande hindamine (tunni alguses): töö kavandamine, materjalide arvutamine","Juhend Teras (II ülesande kirjeldus ja hindamine)."],["2026-12-14","III ülesande hindamine (tunni lõpus): töö teostamine",""]],
+  tests: [["2026-12-14","III ülesande hindamine (tunni lõpus): töö teostamine",""]],
   hw: [["2026-11-16","Võta kaasa oma töövahendid. Tunni lõpus pannakse välja I ülesande hinded."]],
   simple: ["Praegu tehakse I ja II ülesannet (kirjeldused Teras).","I ülesanne peab olema valmis 16. novembri tunniks.","Õppevideod (parema- ja vasakukäelistele) on Teras rubriigis „Kirjandus ja materjalid“."]
  }
